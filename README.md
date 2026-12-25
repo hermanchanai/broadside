@@ -11,7 +11,7 @@ Five-a-side fantasy ship battles. Play with friends online; computer captains fi
 | **Mac** | [Broadside-mac.zip](https://github.com/hermanchanai/broadside/releases/latest/download/Broadside-mac.zip) (102 MB) | Apple or Intel chip, macOS 11 or later |
 | **Windows** | [Broadside-windows.zip](https://github.com/hermanchanai/broadside/releases/latest/download/Broadside-windows.zip) (82 MB) | 64-bit Windows 10 or 11 |
 
-You need an internet connection, also to play alone. Everyone in a match needs the same version: 0.2 and 0.6 cannot play together.
+You need an internet connection, also to play alone. Everyone in a match needs the same version: 0.6.3 cannot play with 0.6 or 0.2.
 
 Tried on a Windows 11 laptop and on a Mac with an Apple chip. Not yet tried on Windows 10 or on an Intel Mac.
 
@@ -44,6 +44,7 @@ You can join after the battle has started. If your connection drops, the game pu
 | 1, 2, 3 | Pick a card at levels 3, 6, 9, 12 and 15 |
 | Alt (hold) | Ranges |
 | Tab (hold) | Scores |
+| P | Pause the battle for everyone, or go on |
 | M | Sound on or off |
 | Mouse wheel | Zoom |
 
